@@ -1,0 +1,8 @@
+interface:
+  display_name: "Senior Architect Review"
+  short_description: "不迎合的资深架构师挑战评审"
+  brand_color: "#1F2933"
+  default_prompt: "Use $my-senior-architect-review to challenge this architecture or requirement before planning implementation."
+
+policy:
+  allow_implicit_invocation: true
